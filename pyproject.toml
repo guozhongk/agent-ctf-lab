@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-ctf-lab"
+version = "0.1.0"
+description = "Interactive local-first CTF training platform for LLM Agent Security, Prompt Injection, Indirect RAG Poisoning, MCP Tool Abuse, and Blue-Team Defense."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [
+  { name = "guozhongk" }
+]
+keywords = ["ctf", "llm-security", "agent-security", "prompt-injection", "owasp-llm-top-10", "mcp", "security-training"]
+
+[project.urls]
+Homepage = "https://github.com/guozhongk/agent-ctf-lab"
+Repository = "https://github.com/guozhongk/agent-ctf-lab"
+Issues = "https://github.com/guozhongk/agent-ctf-lab/issues"
+
+[project.scripts]
+agent-ctf-lab = "agent_ctf_lab.cli:main"
